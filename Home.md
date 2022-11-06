@@ -3,6 +3,26 @@ Welcome to the SWCon-Pyside wiki!
 
 ## Tutorial
 
+### Usage & Example:
+- 1秒間Aボタンを押下し、次の操作まで1秒間待機する
+  ```python3
+  self.press(Button.A, duration=1, wait=1)
+  ```
+- 0.1秒間Bボタンを押下し、左スティックを上に倒す。次の操作まで0.1秒間待機する。
+  ```python
+  self.press([Button.A, Direction.UP], duration=0.1, wait=0.1)
+  ```
+
+  Directionについて、角度・倒し方をより細かく指定することが可能です。
+- 左スティックを45度方向に100%倒す
+  ```python
+  Direction(Stick.LEFT, angle=45, magnification=1)
+  ```
+- 右スティックを240度方向に50%倒す
+  ```python
+  Direction(Stick.RIGHT, angle=240, magnification=0.5)
+  ```
+
 ### 基本の入力
 
 |  Button   ||
@@ -44,23 +64,3 @@ Welcome to the SWCon-Pyside wiki!
 |   LEFT    |   左    |
 | TOP_LEFT  |   左上   |
 |  CENTER   | ニュートラル |
-
-### Usage & Example:
-- 1秒間Aボタンを押下し、次の操作まで1秒間待機する
-  ```python3
-  self.press(Button.A, duration=1, wait=1)
-  ```
-- 0.1秒間Bボタンを押下し、左スティックを上に倒す。次の操作まで0.1秒間待機する。
-  ```python
-  self.press([Button.A, Direction.UP], duration=0.1, wait=0.1)
-  ```
-
-  Directionについて、角度・倒し方をより細かく指定することが可能です。
-- 左スティックを45度方向に100%倒す
-  ```python
-  Direction(Stick.LEFT, angle=45, magnification=1)
-  ```
-- 右スティックを240度方向に50%倒す
-  ```python
-  Direction(Stick.RIGHT, angle=240, magnification=0.5)
-  ```
