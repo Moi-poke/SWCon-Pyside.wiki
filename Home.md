@@ -5,22 +5,22 @@ Welcome to the SWCon-Pyside wiki!
 
 ### 基本の入力
 
-|  Button   |
-|:---------:|
-|     Y     |
-|     B     |
-|     A     |
-|     X     |
-|     L     |
-|     R     |
-|    ZL     |
-|    ZR     |
-|   MINUS   |
-|   PLUS    |
-|  LCLICK   |
-|  RCLICK   |
-|   HOME    |
-|  CAPTURE  |
+|  Button   ||
+|:---------:|:-----:|
+|     Y     ||
+|     B     ||
+|     A     ||
+|     X     ||
+|     L     ||
+|     R     ||
+|    ZL     ||
+|    ZR     ||
+|   MINUS   |-|
+|   PLUS    |+|
+|  LCLICK   |左スティック押し込み|
+|  RCLICK   |右スティック押し込み|
+|   HOME    |ホームボタン|
+|  CAPTURE  |スクリーンショットボタン|
 
 | Direction  | 左スティック |              | 右スティック |
 |:----------:|:------:|:------------:|:------:|
