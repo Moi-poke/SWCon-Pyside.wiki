@@ -1,5 +1,6 @@
 Welcome to the SWCon-Pyside wiki!
 
+![image](https://user-images.githubusercontent.com/59233665/204475215-b6930381-7e44-45af-b1bf-2b08e985656b.png)
 
 ## Tutorial
 
