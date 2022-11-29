@@ -65,3 +65,7 @@ Welcome to the SWCon-Pyside wiki!
 |   LEFT    |   左    |
 | TOP_LEFT  |   左上   |
 |  CENTER   | ニュートラル |
+
+## Afterword
+### お布施
+https://ofuse.me/moi0326
